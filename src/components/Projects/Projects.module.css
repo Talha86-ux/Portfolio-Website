@@ -16,11 +16,10 @@
 
 .projects {
   margin-top: 37px;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 345px));
   justify-content: center;
-  gap: 15px;
+  align-items: stretch;
+  gap: 40px 15px;
   width: 100%;
 }
