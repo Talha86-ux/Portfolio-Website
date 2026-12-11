@@ -62,5 +62,13 @@
     "skills": ["Rails", "PostgreSQL"],
     "demo": "https://www.itsacheckmate.com/integrations",
     "source": ""
+  },
+  {
+    "title": "Sentire Systems",
+    "imageSrc": "projects/Sentire.PNG",
+    "description": "Working as a Full-Stack AI Developer on Maximus Voice AI Agent — a real-time assistant for customer queries, appointments, and orders. Building FastAPI/Supabase backends with Pinecone retrieval and Deepgram/ElevenLabs voice.",
+    "skills": ["Python", "Next.js", "Supabase", "Pinecone", "RAG", "LLM"],
+    "demo": "https://www.sentiresystems.com/",
+    "source": ""
   }
 ]
