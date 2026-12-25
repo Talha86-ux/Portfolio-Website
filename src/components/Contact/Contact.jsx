@@ -15,13 +15,13 @@ export const Contact = () => {
           <img src={getImageUrl("contact/emailIcon.png")} alt="Email icon" />
           <a href="mailto:talha.khalid49@outlook.com">talha.khalid49@outlook.com</a>
         </li>
-        {/* <li className={styles.link}>
+        <li className={styles.link}>
           <img
             src={getImageUrl("contact/linkedinIcon.png")}
             alt="LinkedIn icon"
           />
-          <a href="https://www.linkedin.com/myname">linkedin.com/myname</a>
-        </li> */}
+          <a href="https://www.linkedin.com/in/talha-khalid-513396155/">linkedin.com/in/talha-khalid-513396155/</a>
+        </li>
         <li className={styles.link}>
           <img src={getImageUrl("contact/githubIcon.png")} alt="Github icon" />
           <a href="https://github.com/Talha86-ux">github.com/Talha86-ux</a>

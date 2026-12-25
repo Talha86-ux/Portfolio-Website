@@ -8,10 +8,6 @@
     "imageSrc": "skills/icons-django.png"
   },
   {
-    "title": "Bootstrap",
-    "imageSrc": "skills/Bootstrap.png"
-  },
-  {
     "title": "Tailwind CSS",
     "imageSrc": "skills/Tailwind CSS.png"
   },
@@ -38,5 +34,21 @@
   {
     "title": "Docker",
     "imageSrc": "skills/icons-docker.png"
+  },
+  {
+    "title": "RAG",
+    "imageSrc": "skills/rag.svg"
+  },
+  {
+    "title": "OpenAI",
+    "imageSrc": "skills/openai.svg"
+  },
+  {
+    "title": "Gemini",
+    "imageSrc": "skills/gemini.svg"
+  },
+  {
+    "title": "Pinecone",
+    "imageSrc": "skills/pinecone.svg"
   }
 ]

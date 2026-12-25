@@ -2,7 +2,8 @@
   {
     "title": "Kitchen Connection",
     "imageSrc": "projects/kc.PNG",
-    "description": "Utilized Bootstrap framework, optimized the frontend atchitechure, enhanced loading speed and user retention through intuitive design and responsive layout implementation.",
+    "imageFit": "contain",
+    "description": "Utilized Bootstrap, optimized the frontend architecture, and improved loading speed and user retention through a responsive layout.",
     "skills": ["CSS", "Bootstrap", "Rails", "PostgreSQL"],
     "demo": "https://www.kitchenconnection.org/",
     "source": "https://www.github.com"
@@ -10,7 +11,8 @@
   {
     "title": "Telbee",
     "imageSrc": "projects/telbee.PNG",
-    "description": "Telbee.io, a cutting-edge platform revolutionizing voice messaging. Worked as backend ROR developer alongwith different aspects including background jobs, API development, Third party integrations etc.",
+    "imageFit": "contain",
+    "description": "Backend Rails developer on Telbee.io, a voice messaging platform. Worked on background jobs, API development, and third-party integrations.",
     "skills": ["React JS", "Rails", "PostgreSQL"],
     "demo": "https://www.telbee.io/why-telbee",
     "source": "https://www.github.com"
@@ -18,31 +20,27 @@
   {
     "title": "Person Care",
     "imageSrc": "projects/personcare.PNG",
-    "description": "Served as a full-stack ROR developer for Person.care, a platform dedicated to personalized healthcare solutions. Utilized Bootstrap framework extensively on the frontend and Ruby on Rails as backend.",
-    "skills": ["Bootstrap", "Coffescript", "Rails", "PostgreSQL"],
+    "imageFit": "contain",
+    "description": "Full-stack Rails developer for Person.care, a personalized healthcare platform. Built Bootstrap frontend work and Ruby on Rails backend features.",
+    "skills": ["Bootstrap", "Coffeescript", "Rails", "PostgreSQL"],
     "demo": "https://person.care/",
-    "source": "https://www.github.com"
-  },
-  {
-    "title": "InterApp",
-    "imageSrc": "projects/IAP.png",
-    "description": "Served as a full-stack ROR developer for Person.care, a platform dedicated to personalized healthcare solutions. Utilized Bootstrap framework extensively on the frontend and Ruby on Rails as backend.",
-    "skills": ["Bootstrap", "Rails", "PostgreSQL"],
-    "demo": "http://www.interappusa.com/",
     "source": "https://www.github.com"
   },
   {
     "title": "Hologram",
     "imageSrc": "projects/ffmpeg.png",
-    "description": "Developed and maintained REST APIs and background jobs using Ruby on Rails framework. Worked with Image processing and video backgrounds removal alongwith other functionalities using ffmpeg ruby gem",
+    "imageFit": "contain",
+    "description": "Developed REST APIs and background jobs in Ruby on Rails, including image processing and video background removal with the ffmpeg gem.",
     "skills": ["Ffmpeg", "Rails", "PostgreSQL"],
     "demo": null,
+    "demoLabel": "Backend / API work",
     "source": "https://www.github.com"
   },
   {
     "title": "Warbls",
     "imageSrc": "projects/warbls.PNG",
-    "description": "Worked as React Js frontend developer. Implemented Lazy loading and stripe recurring payments along with other features. Moreover, build API endpoints in Node.js to support stripe recurring payments.",
+    "imageFit": "contain",
+    "description": "React frontend developer. Implemented lazy loading and Stripe recurring payments, and built Node.js API endpoints to support those payments.",
     "skills": ["React JS", "Node JS", "MySQL"],
     "demo": "https://warbls.com/",
     "source": "https://www.github.com"
@@ -50,15 +48,25 @@
   {
     "title": "Teampay",
     "imageSrc": "projects/Teampay.PNG",
-    "description": "Worked as a Full-Stack Developer, implemented responsive and optimized layouts using Next.js, while also developing core backend functionalities in Python, including CRUD operations, background job processing, third-party integrations.",
+    "description": "Full-stack developer. Built responsive Next.js layouts and core Python backend features, including CRUD, background jobs, and third-party integrations.",
     "skills": ["FastAPI", "Next.js", "PostgreSQL"],
     "demo": "https://www.team-pay.co.uk/",
     "source": ""
   },
   {
+    "title": "Caregiver & Facility Shift Management",
+    "imageSrc": "projects/retool-shifts.png",
+    "imageFit": "contain",
+    "description": "Built a Retool application for a healthcare staffing platform. Facilities can log in, post shifts, and manage scheduling from an operational dashboard, with calendar views for managers and a mobile-friendly caregiver experience.",
+    "skills": ["Retool", "Calendar"],
+    "demo": null,
+    "demoLabel": "",
+    "source": ""
+  },
+  {
     "title": "Checkmate",
     "imageSrc": "projects/Checkmate.PNG",
-    "description": "Worked as Senior rails backend developer on integration platform which smoothes the process of placing order to different point of sale systems. Worked with integration of different POS such Aloha, Mobile Bytes, Speedline etc. and ordering platforms like UberEats, Doordash, Grubhub, Opentender etc.",
+    "description": "Senior Rails backend developer on an integration platform that connects ordering systems with POS providers such as Aloha, Speedline, Uber Eats, DoorDash, and Grubhub.",
     "skills": ["Rails", "PostgreSQL"],
     "demo": "https://www.itsacheckmate.com/integrations",
     "source": ""
@@ -66,7 +74,7 @@
   {
     "title": "Sentire Systems",
     "imageSrc": "projects/Sentire.PNG",
-    "description": "Working as a Full-Stack AI Developer on Maximus Voice AI Agent — a real-time assistant for customer queries, appointments, and orders. Building FastAPI/Supabase backends with Pinecone retrieval and Deepgram/ElevenLabs voice.",
+    "description": "Full-stack AI developer on Maximus Voice AI Agent, a real-time assistant for customer queries, appointments, and orders. Building FastAPI/Supabase backends with Pinecone retrieval and Deepgram/ElevenLabs voice.",
     "skills": ["Python", "Next.js", "Supabase", "Pinecone", "RAG", "LLM"],
     "demo": "https://www.sentiresystems.com/",
     "source": ""

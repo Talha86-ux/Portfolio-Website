@@ -19,8 +19,16 @@
     "role": "Senior Software Engineer",
     "organisation": "Euphoria XR",
     "startDate": "November, 2024",
-    "endDate": "Present",
+    "endDate": "July, 2026",
     "experiences": [],
     "imageSrc": "history/euxr.PNG"
+  },
+  {
+    "role": "Full-stack AI developer",
+    "organisation": "TronAI",
+    "startDate": "October, 2026",
+    "endDate": "Present",
+    "experiences": [],
+    "imageSrc": "history/tronai.jpg"
   }
 ]
