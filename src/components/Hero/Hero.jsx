@@ -9,7 +9,7 @@ export default function Hero() {
         <h1 className={styles.title}>Hello, I am Talha</h1>
         <p className={styles.description}>
           I am a full-stack AI developer with 4.5+ years of experience working in
-          Ruby on Rails, Python, RAG, React.js, and low-code Retool.
+          Ruby on Rails, Python, RAG, LLMs, React.js, and low-code Retool.
         </p>
         <a className={styles.workBtn} href="#projects">
           View my Work
