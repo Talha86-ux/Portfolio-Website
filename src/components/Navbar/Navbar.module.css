@@ -1,25 +1,40 @@
 @import "../../vars.css";
 
 .navbar {
-  position: relative;
+  position: sticky;
+  top: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 61px;
-  z-index: 2;
-  margin: 0 10%;
+  width: 100%;
+  padding: 20px max(24px, calc((100% - 1120px) / 2));
+  z-index: 20;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.96) 0%,
+    rgba(15, 23, 42, 0.88) 100%
+  );
+  backdrop-filter: blur(10px);
 }
 
 .title {
-  font-size: 30px;
-  font-weight: 600;
+  font-size: 28px;
+  font-weight: 700;
   text-decoration: none;
   color: var(--color-text);
 }
 
-
 .menuBtn {
   display: none;
+  background: transparent;
+  border: 0;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.menuBtn img {
+  width: 28px;
+  height: 28px;
 }
 
 .menu {
@@ -28,51 +43,63 @@
 
 .menuItems {
   display: flex;
-  gap: 47px;
+  gap: 32px;
   list-style: none;
 }
 
 .menuItems a {
-  font-size: 25px;
+  font-size: 18px;
   color: var(--color-text);
   text-decoration: none;
 }
 
+.menuItems a:hover {
+  color: #93c5fd;
+}
+
 @media screen and (max-width: 830px) {
   .navbar {
-    flex-direction: column;
-    align-items: flex-start;
+    padding: 16px;
   }
 
   .menu {
-    position: absolute;
-    right: 0;
-    margin-right: 10%;
+    position: relative;
     flex-direction: column;
     align-items: flex-end;
-    gap: 11px;
     z-index: 9;
   }
 
   .menuBtn {
-    display: block;
-    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
   }
 
   .menuItems {
     display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
     flex-direction: column;
-    align-items: center;
-    gap: 13px;
-    border-radius: 10px;
-    /* simpler solid background using secondary variable */
-    background: var(--color-secondary);
-    padding: 24px 33px;
-    box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.25);
+    align-items: stretch;
+    gap: 8px;
+    min-width: 180px;
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    padding: 12px;
+    z-index: 30;
+  }
+
+  .menuItems a {
+    display: block;
+    padding: 8px 10px;
+    font-size: 18px;
   }
 
   .menuOpen {
     display: flex;
-    z-index: 1;
   }
 }

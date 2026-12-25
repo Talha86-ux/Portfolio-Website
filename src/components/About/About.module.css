@@ -2,18 +2,18 @@
 
 .container {
   position: relative;
-  background-color: rgba(33, 37, 41, 0.6); /* dark translucent card over dark bg */
-  border-radius: 15px;
-  padding: 73px;
-  margin-top: 129px;
+  background-color: rgba(30, 41, 59, 0.88);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 48px;
+  margin: 88px auto 0;
   z-index: 1;
-  margin-left: 10%;
-  margin-right: 10%;
+  width: var(--content-width);
 }
 
 .title {
   color: var(--color-text);
-  font-size: 35px;
+  font-size: clamp(28px, 4vw, 35px);
   font-weight: 700;
   letter-spacing: 1.75px;
   text-transform: uppercase;
@@ -23,30 +23,34 @@
   display: flex;
   flex-direction: row;
   align-items: center;
+  gap: 32px;
+  margin-top: 24px;
 }
 
 .aboutImage {
-  width: 30%;
-  margin-right: 5%;
+  width: min(280px, 32%);
+  border-radius: var(--radius-sm);
 }
 
 .aboutItems {
   color: var(--color-text);
   display: flex;
   flex-direction: column;
-  gap: 50px;
+  gap: 20px;
+  flex: 1;
 }
 
 .aboutItem {
   display: flex;
   flex-direction: row;
   align-items: center;
-  border-radius: 20px;
+  gap: 16px;
+  border-radius: var(--radius-md);
   list-style: none;
-  padding: 25px;
+  padding: 20px;
   background-image: linear-gradient(
     90deg,
-    rgba(13, 110, 253, 0.2) 0%,
+    rgba(29, 78, 216, 0.22) 0%,
     rgba(255, 255, 255, 0) 100%
   );
   background-size: 0 100%;
@@ -58,20 +62,27 @@
   background-size: 100% 100%;
 }
 
+.aboutItem img {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
 .aboutItem h3 {
-  font-size: 25px;
+  font-size: 22px;
   font-weight: 600;
 }
 
 .aboutItem p {
-  font-size: 25px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-muted);
+  margin-top: 6px;
 }
 
 @media screen and (max-width: 830px) {
   .container {
-    background-color: transparent;
-    padding-left: 0;
-    padding-right: 0;
+    padding: 32px 20px;
   }
 
   .content {
@@ -82,12 +93,8 @@
     display: none;
   }
 
-  .aboutItems {
-    margin-top: 29px;
-  }
-
   .aboutItem {
-    padding-left: 0;
-    padding-right: 0;
+    padding: 8px 0;
+    align-items: flex-start;
   }
 }

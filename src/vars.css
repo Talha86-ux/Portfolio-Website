@@ -1,11 +1,19 @@
 :root {
-  /* Colours */
-  --color-text: #f3f4f6; /* brightest white for contrast */
-  --color-primary: #3b82f6; /* softer blue (less intense) */
-  --color-secondary: #6b7280; /* lighter gray for cards/accents */
-  --color-dark: #374151; /* medium gray for interactive elements */
-  --color-bg: #1f2937; /* charcoal instead of pure black */
+  --color-text: #f8fafc;
+  --color-muted: #cbd5e1;
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-secondary: #334155;
+  --color-dark: #1e293b;
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-border: rgba(148, 163, 184, 0.28);
+  --color-chip: #1e3a8a;
+  --color-icon-well: #f1f5f9;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --content-width: min(1120px, calc(100% - 48px));
 
-  /* Fonts */
-  --font-roboto: "Roboto";
+  --font-roboto: "Roboto", sans-serif;
 }

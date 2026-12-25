@@ -2,34 +2,35 @@
 
 .container {
   color: var(--color-text);
-  margin-top: 79px;
-  margin-left: 10%;
-  margin-right: 10%; /* keep consistent padding on both sides */
-  padding: 60px 10%; /* vertical breathing room + horizontal padding */
-  background-color: var(--color-dark);
-  border-radius: 12px;
+  width: var(--content-width);
+  margin: 88px auto 0;
+  padding: 48px 40px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
 }
 
 .title {
   color: var(--color-text);
-  font-size: 35px;
+  font-size: clamp(28px, 4vw, 35px);
   font-weight: 700;
   letter-spacing: 1.75px;
   text-transform: uppercase;
 }
 
 .content {
-  display: flex;
-  justify-content: center;
-  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  margin-top: 32px;
+  align-items: start;
 }
 
 .skills {
   width: 100%;
-  max-width: 960px; /* limit the overall grid width for readability */
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-  gap: 32px 48px;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 24px 16px;
   justify-items: center;
 }
 
@@ -42,14 +43,14 @@
 }
 
 .skillImageContainer {
-  background-color: var(--color-secondary);
+  background-color: var(--color-icon-well);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 120px;
-  height: 120px;
-  padding: 8px;
+  width: 88px;
+  height: 88px;
+  padding: 16px;
   overflow: hidden;
   transition: transform 0.3s;
 }
@@ -59,37 +60,106 @@
 }
 
 .skillImageContainer img {
-  max-width: 70%;
-  max-height: 70%;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
 }
 
 .skill p {
-  font-size: 18px;
+  font-size: 15px;
   font-family: var(--font-roboto);
   font-weight: 500;
   color: var(--color-text);
 }
 
-
-.imageSize{
-  max-width: 20%;
-  max-height: 20%;
+.history {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style: none;
+  padding-left: 18px;
 }
 
-.iconSize{
-  max-width: 60%;
-  max-height: 60%;
+.history::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #60a5fa 0%, #1d4ed8 100%);
+}
+
+.historyItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(15, 23, 42, 0.45);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.historyItem::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #93c5fd;
+  border: 2px solid var(--color-surface);
+  transform: translateY(-50%);
+}
+
+.historyImageContainer {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--color-icon-well);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.historyImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.historyItemDetails h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.historyItemDetails p {
+  font-size: 15px;
+  color: var(--color-muted);
+  margin-top: 4px;
+}
+
+.historyDates {
+  color: #93c5fd !important;
+}
+
+@media screen and (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media screen and (max-width: 830px) {
-  .content {
-    flex-direction: column;
-    align-items: center;
-    gap: 34px;
+  .container {
+    padding: 32px 20px;
   }
 
   .skills {
-    width: 100%;
+    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
   }
 }
